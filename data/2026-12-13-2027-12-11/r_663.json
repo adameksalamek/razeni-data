@@ -139,7 +139,7 @@
       "cislo": "373",
       "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou, Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
       "odStanice": "",
-      "doStanice": "Plzeň hl.n.",
+      "doStanice": "",
       "sluzby": [
         "_2",
         "_mozkolo",
@@ -161,7 +161,7 @@
       "cislo": "372",
       "popis": "Vůz 1. a 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Velkoprostorový vůz nebo velkoprostorový oddíl, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
       "odStanice": "",
-      "doStanice": "Plzeň hl.n.",
+      "doStanice": "",
       "sluzby": [
         "_12",
         "_mozkolo",
@@ -182,7 +182,7 @@
       "cislo": "369",
       "popis": "Vůz 2. třídy, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
       "odStanice": "",
-      "doStanice": "Plzeň hl.n.",
+      "doStanice": "",
       "sluzby": [
         "_2",
         "_zas",
@@ -201,7 +201,7 @@
       "cislo": "368",
       "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
       "odStanice": "",
-      "doStanice": "Plzeň hl.n.",
+      "doStanice": "",
       "sluzby": [
         "_2",
         "_mozkolo",
@@ -221,7 +221,7 @@
       "cislo": "367",
       "popis": "Vůz 2. třídy, velkoprostorový vůz nebo velkoprostorový oddíl, ve voze plánováno bezdrátové připojení k internetu, vůz vybaven zásuvkami 230V",
       "odStanice": "",
-      "doStanice": "Plzeň hl.n.",
+      "doStanice": "",
       "sluzby": [
         "_2",
         "_vp",
