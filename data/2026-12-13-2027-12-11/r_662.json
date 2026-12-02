@@ -129,10 +129,10 @@
       "sluzby": []
     },
     {
-      "obrazek": "b_2_mozkolo_neginv_d",
-      "rada": "Bbdgmee236",
+      "obrazek": "rv_lokalkadlouha_2_mozkolo_inv_vp",
+      "rada": "Bfhpvee295",
       "cislo": "373",
-      "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou, Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let, Dámský oddíl, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou, Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
       "odStanice": "",
       "doStanice": "Plzeň hl.n.",
       "sluzby": [
@@ -140,7 +140,6 @@
         "_mozkolo",
         "_neginv",
         "_d",
-        "_damy",
         "_zas",
         "_wifi2"
       ],
@@ -212,6 +211,40 @@
       }
     },
     {
+      "obrazek": "b_2_vp",
+      "rada": "Bpee237",
+      "cislo": "367",
+      "popis": "Vůz 2. třídy, velkoprostorový vůz nebo velkoprostorový oddíl, ve voze plánováno bezdrátové připojení k internetu, vůz vybaven zásuvkami 230V",
+      "odStanice": "",
+      "doStanice": "Plzeň hl.n.",
+      "sluzby": [
+        "_2",
+        "_vp",
+        "_zas",
+        "_wifi2"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [
+          {
+            "od": "2027-06-28",
+            "do": "2027-09-03",
+            "dny": [
+              "po",
+              "ut",
+              "st",
+              "ct",
+              "pa",
+              "so",
+              "ne"
+            ]
+          }
+        ],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
       "obrazek": "hv_el",
       "rada": "Lokomotiva",
       "cislo": null,
@@ -259,16 +292,6 @@
     {
       "nazev": "Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let",
       "obrazek": "_d",
-      "odStanice": null,
-      "doStanice": null,
-      "omezeniJizdy": {
-        "rozsahy": [],
-        "jednotliveDny": []
-      }
-    },
-    {
-      "nazev": "Dámský oddíl",
-      "obrazek": "_damy",
       "odStanice": null,
       "doStanice": null,
       "omezeniJizdy": {

@@ -129,85 +129,92 @@
       "sluzby": []
     },
     {
-      "obrazek": "b_2_mozkolo_neginv_d",
-      "rada": "Bbdgmee236",
+      "obrazek": "rv_lokalkadlouha_2_mozkolo_inv_vp",
+      "rada": "Bfhpvee295",
       "cislo": "373",
-      "odStanice": null,
-      "doStanice": null,
-      "omezeniJizdy": {
-        "rozsahy": [],
-        "jednotliveDny": []
-      },
-      "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou, Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let, Dámský oddíl, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou, Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "odStanice": "",
+      "doStanice": "",
       "sluzby": [
         "_2",
         "_mozkolo",
         "_neginv",
         "_d",
-        "_damy",
         "_zas",
         "_wifi2"
-      ]
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
     },
     {
       "obrazek": "ab_12_mozkolo_vp",
       "rada": "ABpee347",
       "cislo": "372",
-      "odStanice": null,
-      "doStanice": null,
-      "omezeniJizdy": {
-        "rozsahy": [],
-        "jednotliveDny": []
-      },
       "popis": "Vůz 1. a 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Velkoprostorový vůz nebo velkoprostorový oddíl, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "odStanice": "",
+      "doStanice": "",
       "sluzby": [
         "_12",
         "_mozkolo",
         "_vp",
         "_zas",
         "_wifi2"
-      ]
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
     },
     {
       "obrazek": "b_2",
       "rada": "Bee238",
       "cislo": "369",
-      "odStanice": null,
-      "doStanice": null,
-      "omezeniJizdy": {
-        "rozsahy": [],
-        "jednotliveDny": []
-      },
       "popis": "Vůz 2. třídy, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "odStanice": "",
+      "doStanice": "",
       "sluzby": [
         "_2",
         "_zas",
         "_wifi2"
-      ]
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
     },
     {
       "obrazek": "b_2_mozkolo_vp",
       "rada": "Bdpee231",
       "cislo": "368",
-      "odStanice": null,
-      "doStanice": null,
-      "omezeniJizdy": {
-        "rozsahy": [],
-        "jednotliveDny": []
-      },
       "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "odStanice": "",
+      "doStanice": "",
       "sluzby": [
         "_2",
         "_mozkolo",
         "_zas",
         "_wifi2"
-      ]
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
     },
     {
       "obrazek": "b_2_vp",
       "rada": "Bpee237",
       "cislo": "367",
-      "popis": "Vůz 2. třídy, Velkoprostorový vůz nebo velkoprostorový oddíl, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "popis": "Vůz 2. třídy, velkoprostorový vůz nebo velkoprostorový oddíl, ve voze plánováno bezdrátové připojení k internetu, vůz vybaven zásuvkami 230V",
       "odStanice": "",
       "doStanice": "",
       "sluzby": [
@@ -220,7 +227,7 @@
         "rozsahy": [
           {
             "od": "2027-06-28",
-            "do": "2027-09-03",
+            "do": "2027-09-02",
             "dny": [
               "po",
               "ut",
@@ -230,17 +237,31 @@
               "so",
               "ne"
             ]
-          },
+          }
+        ],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
+      "obrazek": "b_2_vp",
+      "rada": "Bpee237",
+      "cislo": "366",
+      "popis": "Vůz 2. třídy, velkoprostorový vůz nebo oddíl, vůz vyben ýásuvkami 230V, ve voze je plánováno bezdrátové připjení k internetu",
+      "odStanice": "",
+      "doStanice": "",
+      "sluzby": [
+        "_2",
+        "_vp",
+        "_zas",
+        "_wifi2"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [
           {
             "od": "2026-12-13",
-            "do": "2026-12-18",
-            "dny": [
-              "pa"
-            ]
-          },
-          {
-            "od": "2027-01-03",
-            "do": "2027-06-27",
+            "do": "2027-06-25",
             "dny": [
               "pa"
             ]
@@ -253,9 +274,21 @@
             ]
           }
         ],
-        "jednotliveDny": [],
+        "jednotliveDny": [
+          "2026-12-23",
+          "2027-01-28",
+          "2027-03-24",
+          "2027-03-25",
+          "2027-10-27",
+          "2027-11-16"
+        ],
         "nejedeRozsahy": [],
-        "nejedeDny": []
+        "nejedeDny": [
+          "2026-12-25",
+          "2027-01-01",
+          "2027-03-26",
+          "2027-10-29"
+        ]
       }
     },
     {
@@ -306,16 +339,6 @@
     {
       "nazev": "Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let",
       "obrazek": "_d",
-      "odStanice": null,
-      "doStanice": null,
-      "omezeniJizdy": {
-        "rozsahy": [],
-        "jednotliveDny": []
-      }
-    },
-    {
-      "nazev": "Dámský oddíl",
-      "obrazek": "_damy",
       "odStanice": null,
       "doStanice": null,
       "omezeniJizdy": {

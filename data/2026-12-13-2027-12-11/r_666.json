@@ -1,0 +1,353 @@
+{
+  "kategorie": "R",
+  "cislo": "666",
+  "nazev": "Rožmberk",
+  "omezeniJizdy": {
+    "rozsahy": [
+      {
+        "od": "2026-12-13",
+        "do": "2027-12-11",
+        "dny": [
+          "po",
+          "ut",
+          "st",
+          "ct",
+          "pa",
+          "so",
+          "ne"
+        ]
+      },
+      {
+        "od": "2026-12-13",
+        "do": "2027-12-11",
+        "dny": [
+          "po",
+          "ut",
+          "st",
+          "ct",
+          "pa",
+          "so",
+          "ne"
+        ]
+      }
+    ],
+    "jednotliveDny": [],
+    "nejedeRozsahy": [],
+    "nejedeDny": [
+      "2026-12-25",
+      "2026-12-26",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-03-27",
+      "2027-03-29",
+      "2027-06-06",
+      "2027-07-05"
+    ]
+  },
+  "staniceOtoceni": [
+    "Jihlava"
+  ],
+  "trasa": [
+    {
+      "stanice": "Jihlava",
+      "prijezd": "07:26",
+      "odjezd": "07:36",
+      "zastavuje": true
+    },
+    {
+      "stanice": "Jihlava město",
+      "prijezd": "07:43",
+      "odjezd": "07:45"
+    },
+    {
+      "stanice": "Dolní Cerekev",
+      "prijezd": "08:01",
+      "odjezd": "08:01"
+    },
+    {
+      "stanice": "Batelov",
+      "prijezd": "08:07",
+      "odjezd": "08:08"
+    },
+    {
+      "stanice": "Horní Cerekev",
+      "prijezd": "08:15",
+      "odjezd": "08:16"
+    },
+    {
+      "stanice": "Počátky-Žirovnice",
+      "prijezd": "08:33",
+      "odjezd": "08:34"
+    },
+    {
+      "stanice": "Jindřichův Hradec",
+      "prijezd": "08:56",
+      "odjezd": "08:59"
+    },
+    {
+      "stanice": "Kardašova Řečice",
+      "prijezd": "09:13",
+      "odjezd": "09:13"
+    },
+    {
+      "stanice": "Veselí nad Lužnicí",
+      "prijezd": "09:27",
+      "odjezd": "09:28"
+    },
+    {
+      "stanice": "České Budějovice",
+      "prijezd": "09:55",
+      "odjezd": null,
+      "zastavuje": true
+    }
+  ],
+  "vozy": [
+    {
+      "obrazek": "rv_lokalkadlouha_2_mozkolo_inv_vp",
+      "rada": "Bfhpvee295",
+      "cislo": "373",
+      "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou, Vůz nebo oddíly vyhrazené pro cestující s dětmi Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "odStanice": "",
+      "doStanice": "Plzeň hl.n.",
+      "sluzby": [
+        "_2",
+        "_mozkolo",
+        "_neginv",
+        "_d",
+        "_zas",
+        "_wifi2"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
+      "obrazek": "ab_12_mozkolo_vp",
+      "rada": "ABpee347",
+      "cislo": "372",
+      "popis": "Vůz 1. a 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Velkoprostorový vůz nebo velkoprostorový oddíl, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "odStanice": "",
+      "doStanice": "Plzeň hl.n.",
+      "sluzby": [
+        "_12",
+        "_mozkolo",
+        "_vp",
+        "_zas",
+        "_wifi2"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
+      "obrazek": "b_2",
+      "rada": "Bee238",
+      "cislo": "369",
+      "popis": "Vůz 2. třídy, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "odStanice": "",
+      "doStanice": "Plzeň hl.n.",
+      "sluzby": [
+        "_2",
+        "_zas",
+        "_wifi2"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
+      "obrazek": "b_2_mozkolo_vp",
+      "rada": "Bdpee231",
+      "cislo": "368",
+      "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "odStanice": "",
+      "doStanice": "Plzeň hl.n.",
+      "sluzby": [
+        "_2",
+        "_mozkolo",
+        "_zas",
+        "_wifi2"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
+      "obrazek": "b_2_vp",
+      "rada": "Bpee237",
+      "cislo": "367",
+      "popis": "Vůz 2. třídy, velkoprostorový vůz nebo oddíl, wifi, zásuvky 230V",
+      "odStanice": "",
+      "doStanice": "Plzeň hl.n.",
+      "sluzby": [
+        "_2",
+        "_vp",
+        "_zas",
+        "_wifi2"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [
+          {
+            "od": "2027-06-26",
+            "do": "2028-09-03",
+            "dny": [
+              "pa",
+              "so",
+              "pracovni_den"
+            ]
+          }
+        ],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
+      "obrazek": "b_2_vp",
+      "rada": "Bpee237",
+      "cislo": "366",
+      "popis": "vůz uzamčen bez frekvence cestujících",
+      "odStanice": "",
+      "doStanice": "Plzeň hl.n.",
+      "sluzby": [],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [
+          "2027-01-29",
+          "2027-03-25"
+        ],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
+      "obrazek": "hv_el",
+      "rada": "Lokomotiva",
+      "cislo": "",
+      "popis": "",
+      "odStanice": "",
+      "doStanice": "",
+      "sluzby": [],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    }
+  ],
+  "sluzby": [
+    {
+      "nazev": "Vůz 1. třídy",
+      "obrazek": "_1",
+      "odStanice": null,
+      "doStanice": null,
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": []
+      }
+    },
+    {
+      "nazev": "Vůz 2. třídy",
+      "obrazek": "_2",
+      "odStanice": null,
+      "doStanice": null,
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": []
+      }
+    },
+    {
+      "nazev": "Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "obrazek": "_wifi2",
+      "odStanice": null,
+      "doStanice": null,
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": []
+      }
+    },
+    {
+      "nazev": "Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let",
+      "obrazek": "_d",
+      "odStanice": null,
+      "doStanice": null,
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": []
+      }
+    },
+    {
+      "nazev": "Velkoprostorový vůz nebo velkoprostorový oddíl",
+      "obrazek": "_vp",
+      "odStanice": null,
+      "doStanice": null,
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": []
+      }
+    },
+    {
+      "nazev": "Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou",
+      "obrazek": "_neginv",
+      "odStanice": null,
+      "doStanice": null,
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": []
+      }
+    },
+    {
+      "nazev": "Možnost rezervace místa",
+      "obrazek": "_moz",
+      "odStanice": null,
+      "doStanice": null,
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": []
+      }
+    },
+    {
+      "nazev": "Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo",
+      "obrazek": "_mozkolo",
+      "odStanice": null,
+      "doStanice": null,
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": []
+      }
+    },
+    {
+      "nazev": "Ve vlaku je WC",
+      "obrazek": "_wc",
+      "odStanice": null,
+      "doStanice": null,
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": []
+      }
+    },
+    {
+      "obrazek": "_buf",
+      "nazev": "Roznášková služba nebo samoobslužný automat",
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    }
+  ]
+}

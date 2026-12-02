@@ -129,10 +129,10 @@
       "sluzby": []
     },
     {
-      "obrazek": "b_2_mozkolo_neginv_d",
-      "rada": "Bbdgmee236",
+      "obrazek": "rv_lokalkadlouha_2_mozkolo_inv_vp",
+      "rada": "Bfhpvee295",
       "cislo": "373",
-      "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou, Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let, Dámský oddíl, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou, Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
       "odStanice": "",
       "doStanice": "Plzeň hl.n.",
       "sluzby": [
@@ -140,7 +140,6 @@
         "_mozkolo",
         "_neginv",
         "_d",
-        "_damy",
         "_zas",
         "_wifi2"
       ],
@@ -215,7 +214,7 @@
       "obrazek": "b_2_vp",
       "rada": "Bpee237",
       "cislo": "367",
-      "popis": "Vůz 2. třídy, Velkoprostorový vůz nebo velkoprostorový oddíl, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "popis": "Vůz 2. třídy, velkoprostorový vůz nebo velkoprostorový oddíl, ve voze plánováno bezdrátové připojení k internetu, vůz vybaven zásuvkami 230V",
       "odStanice": "",
       "doStanice": "Plzeň hl.n.",
       "sluzby": [
@@ -225,10 +224,32 @@
         "_wifi2"
       ],
       "omezeniJizdy": {
-        "rozsahy": [
+        "rozsahy": [],
+        "jednotliveDny": [
+          "2026-12-23",
+          "2027-01-28",
+          "2027-03-24",
+          "2027-03-25",
+          "2027-09-28",
+          "2027-10-27",
+          "2027-11-16",
+          "2027-11-17"
+        ],
+        "nejedeRozsahy": [
           {
-            "od": "2027-06-28",
-            "do": "2027-09-03",
+            "od": "2026-12-13",
+            "do": "2027-06-27",
+            "dny": [
+              "po",
+              "ut",
+              "st",
+              "ct",
+              "so"
+            ]
+          },
+          {
+            "od": "2026-12-25",
+            "do": "2027-01-01",
             "dny": [
               "po",
               "ut",
@@ -240,38 +261,34 @@
             ]
           },
           {
-            "od": "2026-12-13",
-            "do": "2026-12-18",
+            "od": "2027-03-26",
+            "do": "2027-03-28",
             "dny": [
+              "po",
+              "ut",
+              "st",
+              "ct",
               "pa",
-              "ne",
-              "svatek"
+              "so",
+              "ne"
             ]
           },
           {
-            "od": "2027-01-03",
-            "do": "2027-06-27",
-            "dny": [
-              "pa",
-              "ne",
-              "svatek"
-            ]
-          },
-          {
-            "od": "2027-09-03",
+            "od": "2027-09-04",
             "do": "2027-12-11",
             "dny": [
-              "pa",
-              "ne",
-              "svatek"
+              "ut",
+              "st",
+              "ct",
+              "so",
+              "po"
             ]
           }
         ],
-        "jednotliveDny": [
-          "2026-12-23"
-        ],
-        "nejedeRozsahy": [],
-        "nejedeDny": []
+        "nejedeDny": [
+          "2027-09-26",
+          "2027-10-29"
+        ]
       }
     },
     {
@@ -322,16 +339,6 @@
     {
       "nazev": "Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let",
       "obrazek": "_d",
-      "odStanice": null,
-      "doStanice": null,
-      "omezeniJizdy": {
-        "rozsahy": [],
-        "jednotliveDny": []
-      }
-    },
-    {
-      "nazev": "Dámský oddíl",
-      "obrazek": "_damy",
       "odStanice": null,
       "doStanice": null,
       "omezeniJizdy": {

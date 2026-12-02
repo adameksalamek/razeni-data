@@ -33,7 +33,10 @@
     ],
     "jednotliveDny": [],
     "nejedeRozsahy": [],
-    "nejedeDny": []
+    "nejedeDny": [
+      "2026-12-25",
+      "2027-01-01"
+    ]
   },
   "staniceOtoceni": [
     "Jihlava"
@@ -42,74 +45,74 @@
     {
       "stanice": "Brno hl.n.",
       "prijezd": null,
-      "odjezd": "07:44",
+      "odjezd": "05:44",
       "zastavuje": true
     },
     {
       "stanice": "Náměšť nad Oslavou",
-      "prijezd": "08:26",
-      "odjezd": "08:28"
+      "prijezd": "06:26",
+      "odjezd": "06:28"
     },
     {
       "stanice": "Třebíč",
-      "prijezd": "08:48",
-      "odjezd": "08:50",
+      "prijezd": "06:48",
+      "odjezd": "06:50",
       "zastavuje": true
     },
     {
       "stanice": "Okříšky",
-      "prijezd": "09:07",
-      "odjezd": "09:08"
+      "prijezd": "07:07",
+      "odjezd": "07:08"
     },
     {
       "stanice": "Jihlava",
-      "prijezd": "09:26",
-      "odjezd": "09:36",
+      "prijezd": "07:26",
+      "odjezd": "07:36",
       "zastavuje": true
     },
     {
       "stanice": "Jihlava město",
-      "prijezd": "09:43",
-      "odjezd": "09:45"
+      "prijezd": "07:43",
+      "odjezd": "07:45"
     },
     {
       "stanice": "Dolní Cerekev",
-      "prijezd": "10:01",
-      "odjezd": "10:01"
+      "prijezd": "08:01",
+      "odjezd": "08:01"
     },
     {
       "stanice": "Batelov",
-      "prijezd": "10:07",
-      "odjezd": "10:08"
+      "prijezd": "08:07",
+      "odjezd": "08:08"
     },
     {
       "stanice": "Horní Cerekev",
-      "prijezd": "10:15",
-      "odjezd": "10:16"
+      "prijezd": "08:15",
+      "odjezd": "08:16"
     },
     {
       "stanice": "Počátky-Žirovnice",
-      "prijezd": "10:33",
-      "odjezd": "10:34"
+      "prijezd": "08:33",
+      "odjezd": "08:34"
     },
     {
       "stanice": "Jindřichův Hradec",
-      "prijezd": "10:56",
-      "odjezd": "10:59"
+      "prijezd": "08:56",
+      "odjezd": "08:59"
     },
     {
       "stanice": "Kardašova Řečice",
-      "prijezd": "11:13",
-      "odjezd": "11:13"
+      "prijezd": "09:13",
+      "odjezd": "09:13"
     },
     {
       "stanice": "Veselí nad Lužnicí",
-      "prijezd": "11:27",
-      "odjezd": "11:28"
+      "prijezd": "09:27",
+      "odjezd": "09:28"
     },
     {
       "stanice": "České Budějovice",
-      "prijezd": "11:55",
+      "prijezd": "09:55",
       "odjezd": null,
       "zastavuje": true
     }
@@ -129,10 +132,10 @@
       "sluzby": []
     },
     {
-      "obrazek": "b_2_mozkolo_neginv_d",
-      "rada": "Bbdgmee236",
+      "obrazek": "rv_lokalkadlouha_2_mozkolo_inv_vp",
+      "rada": "Bfhpvee295",
       "cislo": "373",
-      "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou, Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let, Dámský oddíl, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
+      "popis": "Vůz 2. třídy, Rozšířená přeprava spoluzavazadel s možností rezervace místa pro jízdní kolo, Vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou, Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let, Vůz vybaven zásuvkami 230V, Ve voze je plánováno bezdrátové připojení k inetrnetu",
       "odStanice": "",
       "doStanice": "Plzeň hl.n.",
       "sluzby": [
@@ -140,7 +143,6 @@
         "_mozkolo",
         "_neginv",
         "_d",
-        "_damy",
         "_zas",
         "_wifi2"
       ],
@@ -212,6 +214,40 @@
       }
     },
     {
+      "obrazek": "b_2_vp",
+      "rada": "Bpee237",
+      "cislo": "367",
+      "popis": "Vůz 2. třídy, velkoprostorový vůz nebo velkoprostorový oddíl, ve voze plánováno bezdrátové připojení k internetu, vůz vybaven zásuvkami 230V",
+      "odStanice": "",
+      "doStanice": "Plzeň hl.n.",
+      "sluzby": [
+        "_2",
+        "_vp",
+        "_zas",
+        "_wifi2"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [
+          {
+            "od": "2027-06-28",
+            "do": "2027-09-03",
+            "dny": [
+              "po",
+              "ut",
+              "st",
+              "ct",
+              "pa",
+              "so",
+              "ne"
+            ]
+          }
+        ],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
       "obrazek": "hv_el",
       "rada": "Lokomotiva",
       "cislo": null,
@@ -259,16 +295,6 @@
     {
       "nazev": "Vůz nebo oddíly vyhrazené pro cestující s dětmi do 10 let",
       "obrazek": "_d",
-      "odStanice": null,
-      "doStanice": null,
-      "omezeniJizdy": {
-        "rozsahy": [],
-        "jednotliveDny": []
-      }
-    },
-    {
-      "nazev": "Dámský oddíl",
-      "obrazek": "_damy",
       "odStanice": null,
       "doStanice": null,
       "omezeniJizdy": {
