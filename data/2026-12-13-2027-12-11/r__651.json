@@ -60,21 +60,6 @@
   ],
   "vozy": [
     {
-      "obrazek": "hv_die",
-      "rada": "Lokomotiva",
-      "cislo": "",
-      "popis": "",
-      "odStanice": "Jihlava",
-      "doStanice": "",
-      "sluzby": [],
-      "omezeniJizdy": {
-        "rozsahy": [],
-        "jednotliveDny": [],
-        "nejedeRozsahy": [],
-        "nejedeDny": []
-      }
-    },
-    {
       "obrazek": "rv_lokalkadlouha_2_mozkolo_inv_vp",
       "rada": "Bfhpvee295",
       "cislo": "373",
@@ -185,6 +170,21 @@
             ]
           }
         ],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
+      "obrazek": "hv_die",
+      "rada": "Lokomotiva",
+      "cislo": "",
+      "popis": "",
+      "odStanice": "Jihlava",
+      "doStanice": "",
+      "sluzby": [],
+      "omezeniJizdy": {
+        "rozsahy": [],
         "jednotliveDny": [],
         "nejedeRozsahy": [],
         "nejedeDny": []
