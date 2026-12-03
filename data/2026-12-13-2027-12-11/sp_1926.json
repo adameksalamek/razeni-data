@@ -1,0 +1,107 @@
+{
+  "kategorie": "Sp",
+  "cislo": "1926",
+  "nazev": "",
+  "omezeniJizdy": {
+    "rozsahy": [
+      {
+        "od": "2026-12-13",
+        "do": "2027-12-11",
+        "dny": [
+          "pracovni_den"
+        ]
+      }
+    ],
+    "jednotliveDny": [],
+    "nejedeRozsahy": [],
+    "nejedeDny": []
+  },
+  "staniceOtoceni": [],
+  "trasa": [
+    {
+      "stanice": "Brno hl.n.",
+      "prijezd": "",
+      "odjezd": "14:44"
+    },
+    {
+      "stanice": "Náměšť nad Oslavou",
+      "prijezd": "15:21",
+      "odjezd": "15:28"
+    },
+    {
+      "stanice": "Studenec",
+      "prijezd": "15:35",
+      "odjezd": "15:35"
+    },
+    {
+      "stanice": "Vladislav zast.",
+      "prijezd": "15:44",
+      "odjezd": "15:44"
+    },
+    {
+      "stanice": "Třebíč",
+      "prijezd": "15:56",
+      "odjezd": ""
+    }
+  ],
+  "vozy": [
+    {
+      "obrazek": "hv_lokalkadlouha_2_neginv_vp",
+      "rada": "#8430",
+      "cislo": "",
+      "popis": "Motorový vůz 2. třídy, velkoprostorový vůz nebo velkoprostorový oddíl, motorový vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou",
+      "odStanice": "",
+      "doStanice": "",
+      "sluzby": [
+        "_2",
+        "_vp",
+        "_neginv"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
+      "obrazek": "hv_lokalkavuz_2_kolo_vp",
+      "rada": "Btn753",
+      "cislo": "",
+      "popis": "Vůz 2. třídy, rozšířená přeprava spoluzavazadel (do vyčerpání kapacity), velkoprostorový vůz nebo velkoprostorový oddíl",
+      "odStanice": "",
+      "doStanice": "",
+      "sluzby": [
+        "_2",
+        "_kolo",
+        "_vp"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    },
+    {
+      "obrazek": "hv_lokalkadlouha_2_neginv_vp",
+      "rada": "#8430",
+      "cislo": "",
+      "popis": "Motorový vůz 2. třídy, velkoprostorový vůz nebo velkoprostorový oddíl, motorový vůz vhodný pro přepravu cestujících na vozíku, vybaven zvedací plošinou",
+      "odStanice": "",
+      "doStanice": "",
+      "sluzby": [
+        "_2",
+        "_vp",
+        "_neginv"
+      ],
+      "omezeniJizdy": {
+        "rozsahy": [],
+        "jednotliveDny": [],
+        "nejedeRozsahy": [],
+        "nejedeDny": []
+      }
+    }
+  ],
+  "sluzby": []
+}
